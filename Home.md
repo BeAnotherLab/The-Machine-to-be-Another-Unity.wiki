@@ -34,6 +34,7 @@ Here are the pending tasks, in order of priority. click to go to the correspondi
 * bodyswap support  
 * audio loading/playback  
 * TouchOSC control support   
+* backward compatibility (oculus runtime 0.4.4, Unity 4.5)
 * live stereo video support with ovrVision cameras  
 * TMBA remote (WebRTC streaming) 
 * cardboard support 
