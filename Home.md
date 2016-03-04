@@ -32,12 +32,12 @@ Here are the pending tasks, in order of priority. click to go to the correspondi
 
 * GUI improvement : set camera ID, set serial Port
 * [two-way swap support](https://github.com/BeAnotherLab/The-Machine-to-be-Another-Unity/issues/4)
-* audio loading/playback  
-* TouchOSC control support   
-* machine for laptop (backward compatibility with oculus runtime 0.4.4 and Unity 4.5)
+* [audio loading/playback](https://github.com/BeAnotherLab/The-Machine-to-be-Another-Unity/issues/6)
+* [TouchOSC control support](https://github.com/BeAnotherLab/The-Machine-to-be-Another-Unity/issues/7)
+* [machine for laptop (backward compatibility with oculus runtime 0.4.4 and Unity 4.5)](https://github.com/BeAnotherLab/The-Machine-to-be-Another-Unity/issues/8)
 * live stereo video support with ovrVision cameras  
-* TMBA remote (WebRTC streaming) 
+* [TMBA remote (WebRTC streaming)](https://github.com/BeAnotherLab/The-Machine-to-be-Another-Unity/issues/11)
 * cardboard support 
-* regular video/360 video playback  
-* chroma key support  
+* [flashback videos](https://github.com/BeAnotherLab/The-Machine-to-be-Another-Unity/issues/9)
+* [chroma key support](https://github.com/BeAnotherLab/The-Machine-to-be-Another-Unity/issues/10)  
 * virtual/physical space mapping  
