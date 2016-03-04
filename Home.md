@@ -31,7 +31,7 @@ The priority is to port the functionality from the openFrameworks version ot Uni
 Here are the pending tasks, in order of priority. click to go to the corresponding issues.
 
 * GUI improvement : set camera ID, set serial Port
-* bodyswap support  
+* [two-way swap support](https://github.com/BeAnotherLab/The-Machine-to-be-Another-Unity/issues/4)
 * audio loading/playback  
 * TouchOSC control support   
 * backward compatibility (oculus runtime 0.4.4, Unity 4.5)
