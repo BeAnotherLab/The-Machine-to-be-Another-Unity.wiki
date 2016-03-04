@@ -35,7 +35,7 @@ Here are the pending tasks, in order of priority. click to go to the correspondi
 * [audio loading/playback](https://github.com/BeAnotherLab/The-Machine-to-be-Another-Unity/issues/6)
 * [TouchOSC control support](https://github.com/BeAnotherLab/The-Machine-to-be-Another-Unity/issues/7)
 * [machine for laptop (backward compatibility with oculus runtime 0.4.4 and Unity 4.5)](https://github.com/BeAnotherLab/The-Machine-to-be-Another-Unity/issues/8)
-* live stereo video support with ovrVision cameras  
+* [live stereo video support with ovrVision cameras](https://github.com/BeAnotherLab/The-Machine-to-be-Another-Unity/issues/13)
 * [TMBA remote (WebRTC streaming)](https://github.com/BeAnotherLab/The-Machine-to-be-Another-Unity/issues/11)
 * [mobile phone support](https://github.com/BeAnotherLab/The-Machine-to-be-Another-Unity/issues/12)
 * [flashback videos](https://github.com/BeAnotherLab/The-Machine-to-be-Another-Unity/issues/9)
