@@ -34,7 +34,7 @@ Here are the pending tasks, in order of priority. click to go to the correspondi
 * [two-way swap support](https://github.com/BeAnotherLab/The-Machine-to-be-Another-Unity/issues/4)
 * audio loading/playback  
 * TouchOSC control support   
-* backward compatibility (oculus runtime 0.4.4, Unity 4.5)
+* machine for laptop (backward compatibility with oculus runtime 0.4.4 and Unity 4.5)
 * live stereo video support with ovrVision cameras  
 * TMBA remote (WebRTC streaming) 
 * cardboard support 
