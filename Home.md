@@ -7,7 +7,6 @@ The Machine to be Another is an open-source platform for interdisciplinary art/s
 
 At the moment there are two different hardware setups, which will be operated with the same software.
 
-
 ## Hardware
 ### Servo vest
 Here is the equipment you need 
@@ -23,7 +22,6 @@ Here is the equipment you need
 Here is the equipment you need 
 ![tech rider for body swap](https://github.com/BeAnotherLab/The-Machine-to-be-Another-Unity/blob/master/Files/body%20swap%20rider.png?raw=true)
 * [DK2 Mount](https://github.com/BeAnotherLab/The-Machine-to-be-Another-Unity/blob/master/Files/mount%20DK2.stl)
-* tech rider
 * camera
 
 ## Contribute 
@@ -40,4 +38,4 @@ Here are the pending tasks, in order of priority. click to go to the correspondi
 * [mobile phone support](https://github.com/BeAnotherLab/The-Machine-to-be-Another-Unity/issues/12)
 * [flashback videos](https://github.com/BeAnotherLab/The-Machine-to-be-Another-Unity/issues/9)
 * [chroma key support](https://github.com/BeAnotherLab/The-Machine-to-be-Another-Unity/issues/10)  
-* virtual/physical space mapping  
+* [webcam lens distortion correction](https://github.com/BeAnotherLab/The-Machine-to-be-Another-Unity/issues/14)
