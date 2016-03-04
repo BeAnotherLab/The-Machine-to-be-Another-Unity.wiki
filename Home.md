@@ -16,7 +16,7 @@ In this setup, usually shown in festivals as an installation both people are inv
 
 ## Hardware
 ### Servo vest
-Here is the equipment you need 
+Here is the equipment you need to build the vest. Tutorial coming soon.
 * arduino shield
 * battery pack
 * servo kit
@@ -30,6 +30,7 @@ Here is the equipment you need
 ![tech rider for body swap](https://github.com/BeAnotherLab/The-Machine-to-be-Another-Unity/blob/master/Files/body%20swap%20rider.png?raw=true)
 * [DK2 Mount](https://github.com/BeAnotherLab/The-Machine-to-be-Another-Unity/blob/master/Files/mount%20DK2.stl)
 * camera
+Tutorial coming soon.
 
 ## Contribute 
 The priority is to port the functionality from the openFrameworks version ot Unity.
