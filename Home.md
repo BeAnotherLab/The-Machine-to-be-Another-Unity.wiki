@@ -3,7 +3,10 @@
 We are porting the software previously built in openFrameworks to Unity. With this port we aim to make it more user-friendly, and easier for people interested to contribute and experiment.
 
 ## Intro
-The Machine to be Another is an open-source platform for interdisciplinary art/science research on empathy and embodiment. It works as a perspective-taking device that allows to experience another person's perception through combination of different sensory contigencies. For example, you can see through someone else's eyes and be immersed in their body while listening to a personal narrative. What is happening is up to you. We like to co-design experiences with people that cross our path to integrate their perspectives and ideas to carry the work across disciplines and cultures. You can find some examples [here](http://beanotherlab.org/projects/portfolio)
+The Machine to be Another is an open-source platform for interdisciplinary art/science research on empathy and embodiment. It works as a perspective-taking device that allows to experience another person's perception through combination of different sensory contigencies. For example, you can see through someone else's eyes and be immersed in their body while listening to a personal narrative. What is happening is up to you. We like to co-design experiences with people that cross our path to integrate their perspectives and ideas to carry the work across disciplines and cultures. You can find some examples [here](http://beanotherlab.org/projects/portfolio).
+
+At the moment there are two different hardware setups, which will be operated with the same software.
+
 
 ## Hardware
 ### Servo vest
@@ -19,7 +22,7 @@ Here is the equipment you need
 ### Body swap
 Here is the equipment you need 
 ![tech rider for body swap](https://github.com/BeAnotherLab/The-Machine-to-be-Another-Unity/blob/master/Files/body%20swap%20rider.png?raw=true)
-[DK2 Mount](https://github.com/BeAnotherLab/The-Machine-to-be-Another-Unity/blob/master/Files/mount%20DK2.stl)
+* [DK2 Mount](https://github.com/BeAnotherLab/The-Machine-to-be-Another-Unity/blob/master/Files/mount%20DK2.stl)
 * tech rider
 * camera
 
