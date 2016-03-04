@@ -6,7 +6,11 @@ We are porting the software previously built in openFrameworks to Unity. With th
 The Machine to be Another is an open-source platform for interdisciplinary art/science research on empathy and embodiment. It works as a perspective-taking device that allows to experience another person's perception through combination of different sensory contigencies. For example, you can see through someone else's eyes and be immersed in their body while listening to a personal narrative. What is happening is up to you. We like to co-design experiences with people that cross our path to integrate their perspectives and ideas to carry the work across disciplines and cultures. You can find some examples [here](http://beanotherlab.org/projects/portfolio).
 
 At the moment there are two different hardware setups, which will be operated with the same software.
+### one-way swap
+![classic setup](https://github.com/BeAnotherLab/The-Machine-to-be-Another-Unity/blob/master/Files/one-way%20swap.png)
 
+### two-way swap
+![two-way swap](https://github.com/BeAnotherLab/The-Machine-to-be-Another-Unity/blob/master/Files/gender%20swap%20mu.jpg?raw=true)
 ## Hardware
 ### Servo vest
 Here is the equipment you need 
