@@ -30,6 +30,7 @@ Here is the equipment you need
 The priority is to port the functionality from the openFrameworks version ot Unity.
 Here are the pending tasks, in order of priority. click to go to the corresponding issues.
 
+* GUI improvement : set camera ID, set serial Port
 * bodyswap support  
 * audio loading/playback  
 * TouchOSC control support   
