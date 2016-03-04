@@ -8,9 +8,12 @@ The Machine to be Another is an open-source platform for interdisciplinary art/s
 At the moment there are two different hardware setups, which will be operated with the same software.
 ### one-way swap
 ![classic setup](https://github.com/BeAnotherLab/The-Machine-to-be-Another-Unity/blob/master/Files/one-way%20swap.png)
+In this setup, the performer is copying the movements of the user, who is immersed in his body while listening to the story of the performer. This setup allows more freedom of movement for the user and more accuracy when copying movements.
 
 ### two-way swap
 ![two-way swap](https://github.com/BeAnotherLab/The-Machine-to-be-Another-Unity/blob/master/Files/gender%20swap%20mu.jpg?raw=true)
+In this setup, usually shown in festivals as an installation both people are invited to synchronize with each other's movements. This is meant as a playful exploration of intimacy and empathy as explored in the original [gender swap](https://vimeo.com/84150219) video
+
 ## Hardware
 ### Servo vest
 Here is the equipment you need 
