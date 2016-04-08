@@ -10,7 +10,7 @@ At the moment there are two different hardware setups, which will be operated wi
 ![classic setup](https://github.com/BeAnotherLab/The-Machine-to-be-Another-Unity/blob/master/Files/one-way%20swap.png)
 In this setup, the performer is copying the movements of the user, who is immersed in his body while listening to the story of the performer. This setup allows more freedom of movement for the user and more accuracy when copying movements.
 
-Instructions on how to run the one-way swap can be found in ![this pdf](https://github.com/BeAnotherLab/The-Machine-to-be-Another-Unity/blob/master/Files/The%20Machine%20to%20Be%20Another%20Protocols.pdf).
+Instructions on how to run the one-way swap can be found in [this pdf](https://github.com/BeAnotherLab/The-Machine-to-be-Another-Unity/blob/master/Files/The%20Machine%20to%20Be%20Another%20Protocols.pdf).
 ### two-way swap
 ![two-way swap](https://github.com/BeAnotherLab/The-Machine-to-be-Another-Unity/blob/master/Files/gender%20swap%20mu.jpg?raw=true)
 In this setup, usually shown in festivals as an installation both people are invited to synchronize with each other's movements. This is meant as a playful exploration of intimacy and empathy as explored in the original [gender swap](https://vimeo.com/84150219) video
